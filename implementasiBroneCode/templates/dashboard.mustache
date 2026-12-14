@@ -1,0 +1,40 @@
+<section class="brone-overview" data-brone-dashboard="{{data}}" aria-label="Course Overview">
+    <h2>Course Overview</h2>
+    <p class="brone-count" data-count aria-live="polite"></p>
+    <div class="brone-controls">
+        <label>Tampilkan
+            <select data-filter>
+                <option value="visible">Semua yang ditampilkan</option>
+                <option value="star">Favorit</option>
+                <option value="hidden">Disembunyikan</option>
+            </select>
+        </label>
+        <label>Mode Tampilan
+            <select data-mode>
+                <option value="card">Card</option>
+                <option value="list">List</option>
+                <option value="summary">Summary</option>
+            </select>
+        </label>
+        <div class="brone-search">
+            <label>Cari mata kuliah<input type="search" data-search placeholder="Masukkan nama mata kuliah"></label>
+            <button type="button" data-clear>Hapus</button>
+        </div>
+    </div>
+    <div class="brone-notice" data-notice>
+        <p data-message role="status" aria-atomic="true"></p>
+        <button type="button" data-dismiss hidden>Tutup</button>
+    </div>
+    <div data-groups></div>
+    <dialog class="brone-dialog" data-dialog>
+        <form method="dialog">
+            <h3>Sembunyikan mata kuliah?</h3>
+            <p data-dialog-text></p>
+            <div>
+                <button value="cancel" autofocus>Batal</button>
+                <button value="hide" class="brone-primary">Sembunyikan</button>
+            </div>
+        </form>
+    </dialog>
+    <noscript>Aktifkan JavaScript untuk menggunakan Course Overview.</noscript>
+</section>
